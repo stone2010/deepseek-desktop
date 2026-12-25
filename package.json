@@ -8,7 +8,7 @@
     "dist": "electron-builder --win dir"
   },
   "author": "",
-  "license": "LicenseRef-MITNC-1.0",
+  "license": "Apache-2.0",
   "devDependencies": {
     "electron": "^44.3.0",
     "electron-builder": "^26.15.3"
